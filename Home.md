@@ -38,4 +38,6 @@ Loại 500g: …………..
 Loại 1Kg: ………….
 Hãy liên hệ trực tiếp đến Lê Vũ Beauty để được tư vấn.
 
+Link bài viết: [https://github.com/duongbt26/tinh-bot-nghe-nguyen-chat-gia-bao-nhieu/wiki#gi%C3%81-tinh-b%E1%BB%98t-ngh%E1%BB%86-nguy%C3%8An-ch%E1%BA%A4t-bao-nhi%C3%8Au](https://github.com/duongbt26/tinh-bot-nghe-nguyen-chat-gia-bao-nhieu/wiki#gi%C3%81-tinh-b%E1%BB%98t-ngh%E1%BB%86-nguy%C3%8An-ch%E1%BA%A4t-bao-nhi%C3%8Au)
+
 Link bài viết khác: [https://www.facebook.com/permalink.php?story_fbid=1560254077400853&id=1560242184068709](https://www.facebook.com/permalink.php?story_fbid=1560254077400853&id=1560242184068709)
